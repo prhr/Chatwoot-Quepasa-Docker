@@ -51,9 +51,9 @@ require (
 	github.com/swaggo/swag v1.8.12 // indirect
 	go.mau.fi/libsignal v0.1.0 // indirect
 	go.mau.fi/whatsmeow v0.0.0-20230407182255-e4dca20d3923 // indirect
-	golang.org/x/crypto v0.7.0 // indirect
-	golang.org/x/net v0.8.0 // indirect
-	golang.org/x/sys v0.7.0 // indirect
+	golang.org/x/crypto v0.52.0 // indirect
+	golang.org/x/net v0.54.0 // indirect
+	golang.org/x/sys v0.45.0 // indirect
 	golang.org/x/tools v0.7.0 // indirect
 	google.golang.org/protobuf v1.30.0 // indirect
 	gopkg.in/yaml.v3 v3.0.1 // indirect
@@ -71,4 +71,4 @@ replace github.com/sufficit/sufficit-quepasa/whatsapp => ./whatsapp
 
 replace github.com/sufficit/sufficit-quepasa/whatsmeow => ./whatsmeow
 
-go 1.19
+go 1.25.0
